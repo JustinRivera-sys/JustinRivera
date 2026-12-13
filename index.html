@@ -2,103 +2,251 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Currículum Vitae</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Currículum Vitae de Justin Rivera, Ingeniero en Sistemas con experiencia en desarrollo web, soporte técnico y bases de datos.">
-  <meta name="keywords" content="Currículum, Ingeniería en Sistemas, Desarrollador Web, Guatemala">
+  <title>Justin Rivera | Soporte TI, Redes e Infraestructura</title>
+  <meta name="description" content="Justin Daniel Rivera López — Estudiante de Ingeniería en Ciencias y Sistemas con más de 5 años de experiencia en soporte TI, redes, infraestructura y automatización industrial en Guatemala.">
+  <meta name="keywords" content="Justin Rivera, Soporte TI, Redes, Infraestructura, Field Support Engineer, PLC Rockwell, Active Directory, Guatemala">
   <meta name="author" content="Justin Rivera">
+  <meta property="og:title" content="Justin Rivera | Soporte TI, Redes e Infraestructura">
+  <meta property="og:description" content="Soporte TI, redes corporativas e industriales y automatización. Field Support Engineer en Blue Dot Engineering Guatemala.">
+  <meta property="og:image" content="J2.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700" rel="stylesheet">
 </head>
 <body>
 
-  <section class="et-hero-tabs">
-    <h1>JUSTIN RIVERA</h1>
-    <h3>Ingeniero en Sistemas | Desarrollador Web | Técnico en Informática</h3>
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__brand">Justin Rivera</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#perfil">Perfil</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#educacion">Educación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
 
-    <img src="J2.jpeg" alt="Foto de Justin Rivera" class="profile-photo">
-
-    <div class="et-hero-tabs-container">
-      <a class="et-hero-tab" href="#perfil">Acerca de mí</a>
-      <a class="et-hero-tab" href="#experiencia">Experiencia</a>
-      <a class="et-hero-tab" href="#educacion">Educación</a>
-      <a class="et-hero-tab" href="#habilidades">Habilidades</a>
-      <a class="et-hero-tab" href="#proyectos">Proyectos</a>
-      <a class="et-hero-tab" href="#contacto">Contacto</a>
-      <span class="et-hero-tab-slider"></span>
+  <section class="hero" id="inicio">
+    <div class="hero__inner">
+      <img src="J2.jpeg" alt="Foto de Justin Rivera" class="hero__photo">
+      <div class="hero__text">
+        <p class="hero__kicker">Hola, soy</p>
+        <h1>Justin Daniel<br>Rivera López</h1>
+        <p class="hero__role">Soporte TI · Redes e Infraestructura · Automatización Industrial</p>
+        <p class="hero__current">Field Support Engineer en <strong>Blue Dot Engineering Guatemala</strong></p>
+        <div class="hero__actions">
+          <a href="CV Justin Rivera.pdf" download class="btn btn--primary">Descargar CV</a>
+          <a href="#contacto" class="btn btn--ghost">Contactarme</a>
+        </div>
+        <div class="hero__social">
+          <a href="https://www.linkedin.com/in/justin-rivera-3b0721318" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/JustinRivera-sys" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <main class="et-main">
-    <section class="et-slide" id="perfil">
-      <h1>Un poco de mí</h1>
-      <p>Soy estudiante de ingeniería en sistemas con experiencia en desarrollo web, soporte técnico y manejo de bases de datos. Me especializo en crear soluciones prácticas y eficientes que mejoran procesos internos. Destaco por mi proactividad, capacidad de análisis y disposición para aprender.</p>
-    </section>
+  <main>
 
-    <section class="et-slide" id="experiencia">
-      <h1>Experiencia</h1>
-      <h3>Ogilvy Guatemala</h3>
-      <p><em>Asistente de Informática | Agosto 2021 – Actualidad</em></p>
-      <p><strong>Resumen:</strong> Encargado del soporte técnico a usuarios, diagnóstico y mantenimiento de equipos, así como del desarrollo y mejora de herramientas internas.</p>
-      <ul>
-        <li>Diagnóstico y reparación de hardware de computadoras y periféricos.</li>
-        <li>Atención y solución de incidencias técnicas en sitio y remoto.</li>
-        <li>Mantenimiento y actualización de software corporativo.</li>
-        <li>Desarrollo de aplicaciones internas para procesos administrativos.</li>
-        <li>Soporte en redes y tareas generales de IT.</li>
-      </ul>
-    </section>
-
-    <section class="et-slide" id="educacion">
-      <h1>Educación</h1>
-      <h3>Universidad Mariano Gálvez de Guatemala</h3>
-      <p><em>Ingeniería en Ciencias y Sistemas | 2022 – Presente</em></p>
-      <h3>Colegio San José de los Infantes</h3>
-      <p><em>Bachiller en Computación | 2018</em></p>
-    </section>
-
-    <section class="et-slide" id="habilidades">
-      <h1>Habilidades</h1>
-      <h3>Técnicas</h3>
-      <ul>
-        <li>HTML, CSS, JavaScript, Bootstrap, jQuery.</li>
-        <li>Gestión de bases de datos (Oracle, MySQL).</li>
-        <li>Soporte técnico, mantenimiento de equipos.</li>
-        <li>Instalación y configuración de sistemas operativos.</li>
-      </ul>
-      <h3>Personales</h3>
-      <ul>
-        <li>Trabajo en equipo, liderazgo.</li>
-        <li>Pensamiento analítico y resolución de problemas.</li>
-        <li>Responsabilidad, adaptabilidad, ética profesional.</li>
-      </ul>
-    </section>
-
-    <section class="et-slide" id="proyectos">
-      <h1>Proyectos</h1>
-      <ul>
-        <li><strong>Sistema de gestión de tickets:</strong> Web con JSP, Bootstrap y Oracle, registro/prioridad de tickets y reportes en PDF.</li>
-        <li><strong>Página de catálogo:</strong> HTML, CSS, PHP y MySQL, búsqueda y administración de productos.</li>
-        <li><strong>Automatización de reportes:</strong> Script Python con `openpyxl` para generar informes Excel automáticamente.</li>
-      </ul>
-    </section>
-
-    <section class="et-slide" id="contacto">
-      <h1>Contacto</h1>
-      <p>📧 <a href="mailto:jtdanyrivera@hotmail.com">jtdanyrivera@hotmail.com</a></p>
-      <p>📞 <a href="tel:+50258757478">+502 5875-7478</a></p>
-      <p>📍 Ciudad de Guatemala</p>
-
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/justin-rivera-3b0721318" target="_blank">LinkedIn</a>
-        <a href="https://github.com/JustinRivera-sys" target="_blank">GitHub</a>
+    <section class="section" id="perfil">
+      <div class="container">
+        <h2 class="section__title">Perfil</h2>
+        <div class="profile">
+          <p>Estudiante de Ingeniería en Ciencias y Sistemas con más de 5 años de experiencia en soporte técnico TI, infraestructura tecnológica y entornos industriales. Experiencia en administración de Active Directory, soporte a usuarios, servidores, redes corporativas y diagnóstico de conectividad.</p>
+          <p>Actualmente me desempeño como Field Support Engineer, brindando soporte a sistemas de automatización industrial y redes de comunicación. Cuento con conocimientos de Windows, Linux, Cisco, VPN, Python y bases de datos SQL.</p>
+        </div>
+        <ul class="stats">
+          <li><strong>5+</strong><span>años en TI</span></li>
+          <li><strong>~100</strong><span>usuarios atendidos</span></li>
+          <li><strong>8</strong><span>semestres de Ingeniería</span></li>
+        </ul>
       </div>
-
-      <a href="CV Justin Rivera.pdf" download class="download-btn">Descargar CV en PDF</a>
     </section>
+
+    <section class="section section--alt" id="experiencia">
+      <div class="container">
+        <h2 class="section__title">Experiencia</h2>
+
+        <div class="timeline">
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3>Field Support Engineer</h3>
+                <p class="job__company">Blue Dot Engineering Guatemala</p>
+              </div>
+              <span class="job__date">Feb 2025 – Actualidad</span>
+            </div>
+            <ul>
+              <li>Soporte en campo y puesta en marcha de sistemas de automatización industrial para clientes como Amazon y Cervecería Centroamericana.</li>
+              <li>Instalación, cableado y diagnóstico de redes industriales PROFINET, PROFIBUS y Ethernet/IP, incluyendo redes aisladas.</li>
+              <li>Configuración de switches industriales, direccionamiento IP y comunicación entre PLC, variadores y dispositivos de campo.</li>
+              <li>Diagnóstico y soporte de sistemas PLC Rockwell mediante Studio 5000, utilizando herramientas de Python y Grafana para pruebas y monitoreo de sistemas industriales.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job__head">
+              <div>
+                <h3>Asistente de Informática</h3>
+                <p class="job__company">Ogilvy Guatemala</p>
+              </div>
+              <span class="job__date">Ago 2021 – Feb 2025</span>
+            </div>
+            <ul>
+              <li>Soporte técnico presencial y remoto a cerca de 100 usuarios mediante sistema de tickets.</li>
+              <li>Administración de Active Directory: creación y gestión de usuarios en el dominio.</li>
+              <li>Administración de servidores, copias de seguridad y respaldos de información.</li>
+              <li>Configuración de switches Cisco, redes LAN y Wi-Fi; acceso remoto con VPN Barracuda.</li>
+              <li>Ensamble, mantenimiento preventivo y correctivo de equipos; cableado estructurado.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="container">
+        <h2 class="section__title">Habilidades técnicas</h2>
+        <div class="skills">
+          <div class="skill-card">
+            <h3>Soporte TI</h3>
+            <ul class="tags">
+              <li>Active Directory</li><li>Microsoft 365</li><li>Servidores</li><li>Respaldos</li><li>Sistema de tickets</li><li>Ensamble y mantenimiento</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Soporte remoto</h3>
+            <ul class="tags">
+              <li>AnyDesk</li><li>TeamViewer</li><li>RDP</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Sistemas operativos y virtualización</h3>
+            <ul class="tags">
+              <li>Windows</li><li>Linux</li><li>VMware</li><li>VirtualBox</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Redes</h3>
+            <ul class="tags">
+              <li>TCP/IP</li><li>VLAN</li><li>Switches Cisco</li><li>LAN y Wi-Fi</li><li>VPN Barracuda</li><li>Cableado estructurado</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Diagnóstico de red</h3>
+            <p>Análisis de tráfico, solución de fallas de conectividad y configuración de dispositivos por consola.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Automatización industrial</h3>
+            <ul class="tags">
+              <li>PLC Rockwell</li><li>Studio 5000</li><li>PROFINET</li><li>PROFIBUS</li><li>Ethernet/IP</li><li>Switches industriales</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Programación</h3>
+            <ul class="tags">
+              <li>Python</li><li>C#</li><li>Java</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Bases de datos</h3>
+            <ul class="tags">
+              <li>SQL Server</li><li>MySQL</li><li>MariaDB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="proyectos">
+      <div class="container">
+        <h2 class="section__title">Proyectos</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>CORE</h3>
+            <p>Asistente de IA local que funciona dentro de la red corporativa, para que la información confidencial no salga a servicios en la nube.</p>
+            <ul class="tags tags--small"><li>Python</li><li>IA local</li></ul>
+            <a href="https://github.com/JustinRivera-sys/CORE" target="_blank" rel="noopener" class="project__link">Ver en GitHub →</a>
+          </article>
+          <article class="project">
+            <h3>Sistema de gestión de tickets</h3>
+            <p>Aplicación web para registrar y priorizar tickets de soporte, con generación de reportes en PDF.</p>
+            <ul class="tags tags--small"><li>JSP</li><li>Bootstrap</li><li>Oracle</li></ul>
+          </article>
+          <article class="project">
+            <h3>Catálogo web</h3>
+            <p>Sitio para búsqueda y administración de productos.</p>
+            <ul class="tags tags--small"><li>PHP</li><li>MySQL</li><li>HTML/CSS</li></ul>
+          </article>
+          <article class="project">
+            <h3>Automatización de reportes</h3>
+            <p>Script que genera reportes en Excel de forma automática.</p>
+            <ul class="tags tags--small"><li>Python</li><li>openpyxl</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="educacion">
+      <div class="container">
+        <h2 class="section__title">Educación e idiomas</h2>
+        <div class="edu">
+          <div class="edu__item">
+            <h3>Ingeniería en Ciencias y Sistemas</h3>
+            <p>Universidad Mariano Gálvez de Guatemala</p>
+            <span>2022 – Actualidad · 8 semestres cursados</span>
+          </div>
+          <div class="edu__item">
+            <h3>Bachiller en Ciencias y Letras con Orientación en Computación</h3>
+            <p>Colegio San José de los Infantes</p>
+            <span>2018</span>
+          </div>
+          <div class="edu__item">
+            <h3>Idiomas</h3>
+            <p>Español: nativo</p>
+            <p>Inglés: intermedio (lectura y escritura técnica)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contacto">
+      <div class="container contact">
+        <h2 class="section__title section__title--light">Contacto</h2>
+        <p class="contact__lead">¿Tenés una oportunidad en soporte TI, redes o automatización? Escribime.</p>
+        <div class="contact__grid">
+          <a href="mailto:jtdanyrivera@hotmail.com" class="contact__item">
+            <span>Correo</span>jtdanyrivera@hotmail.com
+          </a>
+          <a href="tel:+50258757478" class="contact__item">
+            <span>Teléfono</span>+502 5875-7478
+          </a>
+          <div class="contact__item">
+            <span>Ubicación</span>Zona 11 de Mixco, Guatemala
+          </div>
+        </div>
+        <div class="hero__actions hero__actions--center">
+          <a href="CV Justin Rivera.pdf" download class="btn btn--primary">Descargar CV en PDF</a>
+          <a href="https://www.linkedin.com/in/justin-rivera-3b0721318" target="_blank" rel="noopener" class="btn btn--ghost-light">LinkedIn</a>
+          <a href="https://github.com/JustinRivera-sys" target="_blank" rel="noopener" class="btn btn--ghost-light">GitHub</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <footer class="footer">
+    <p>© <span id="year"></span> Justin Daniel Rivera López</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
